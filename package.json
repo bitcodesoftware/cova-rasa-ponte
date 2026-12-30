@@ -1,0 +1,9 @@
+{
+  "name": "cova-rasa-ponte",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ponte de salas do Cova Rasa",
+  "main": "ponte.js",
+  "scripts": { "start": "node ponte.js" },
+  "engines": { "node": ">=18" }
+}

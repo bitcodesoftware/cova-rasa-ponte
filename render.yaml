@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: cova-rasa-ponte
+    runtime: node
+    plan: free
+    region: virginia
+    buildCommand: "true"
+    startCommand: node ponte.js
+    healthCheckPath: /
